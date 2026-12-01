@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fußball">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Fußball-Kalender</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: eine Spalte wie ein Spielplan-Aushang – Reiter oben, Spieltage als Blöcke, Sender als Plaketten */
+  :root {
+    --bg: #eef1f4; --card: #ffffff; --line: #d9dfe6; --fg: #14202b; --muted: #5d6b78;
+    --accent: #0b6e4f; --accent-fg: #ffffff; --live: #c62828;
+    --sky: #0a5bd3; --dazn: #111111; --dazn-fg: #f2f2ee; --prime: #00a8e1; --free: #1f8a3c;
+    --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+    --bg: #0e141a; --card: #17202a; --line: #263240; --fg: #eaf0f5; --muted: #93a2b1;
+    --accent: #34c38f; --accent-fg: #0b1a12; --live: #ff6b6b;
+    --sky: #3d86ff; --dazn: #f2f2ee; --dazn-fg: #111111; --prime: #33bdf0; --free: #3fbf62; color-scheme: dark } }
+  :root[data-theme="dark"] {
+    --bg: #0e141a; --card: #17202a; --line: #263240; --fg: #eaf0f5; --muted: #93a2b1;
+    --accent: #34c38f; --accent-fg: #0b1a12; --live: #ff6b6b;
+    --sky: #3d86ff; --dazn: #f2f2ee; --dazn-fg: #111111; --prime: #33bdf0; --free: #3fbf62; color-scheme: dark }
+
+  body { background: var(--bg); color: var(--fg); font: 16px/1.45 var(--body); }
+  .wrap { max-width: 640px; margin: 0 auto; padding-block: 16px 40px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1 { font: 700 2.1rem/1 var(--display); letter-spacing: .01em; margin: 4px 0 2px; text-transform: uppercase; text-wrap: balance; }
+  .stand { color: var(--muted); font-size: .85rem; }
+  nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding-block: 12px; }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+  nav button { font: 600 1.05rem/1 var(--display); text-transform: uppercase; letter-spacing: .03em;
+    padding: 12px 4px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
+  nav button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+  nav button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .day { margin-top: 18px; }
+  .day h2 { font: 700 1.25rem/1.1 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 0 0 8px; }
+  .day h2 b { color: var(--fg); }
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid;
+    grid-template-columns: 4.2rem 1fr; gap: 4px 12px; align-items: start; }
+  .game + .game { margin-top: 8px; }
+  .time { font: 700 1.6rem/1 var(--display); font-variant-numeric: tabular-nums; padding-top: 2px; }
+  .time.live { color: var(--live); }
+  .teams { font-weight: 600; font-size: 1.05rem; min-width: 0; overflow-wrap: anywhere; }
+  .teams span { color: var(--muted); font-weight: 400; }
+  .tv { grid-column: 2; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tv i { font-style: normal; font-size: .8rem; font-weight: 600; padding: 3px 9px; border-radius: 99px;
+    border: 1px solid var(--line); color: var(--fg); }
+  .tv i.sky { background: var(--sky); border-color: var(--sky); color: #fff; }
+  .tv i.dazn { background: var(--dazn); border-color: var(--dazn); color: var(--dazn-fg); }
+  .tv i.prime { background: var(--prime); border-color: var(--prime); color: #06202b; }
+  .tv i.free { background: var(--free); border-color: var(--free); color: #fff; }
+  .empty, .hint { color: var(--muted); }
+  .hint { font-size: .85rem; margin-top: 22px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; font-variant-numeric: tabular-nums; margin-top: 16px; }
+  th, td { padding: 9px 8px; text-align: right; border-bottom: 1px solid var(--line); }
+  th { font: 600 .8rem/1 var(--body); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  th:nth-child(2), td:nth-child(2) { text-align: left; }
+  td:first-child { color: var(--muted); width: 2.2rem; }
+  tr:last-child td { border-bottom: 0; }
+  tr.cl td:first-child { box-shadow: inset 3px 0 var(--accent); }
+  tr.down td:first-child { box-shadow: inset 3px 0 var(--live); }
+  .pts { font-weight: 700; }
+  body { margin: 0; }
+  :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <h1>Wer spielt wann &amp; wo?</h1>
+  <div class="stand" id="stand">Spielplan wird geladen …</div>
+  <nav role="tablist" aria-label="Wettbewerb">
+    <button id="tab-bl" role="tab" data-v="bl" aria-selected="true">Bundesliga</button>
+    <button id="tab-pokal" role="tab" data-v="pokal" aria-selected="false">Pokal</button>
+    <button id="tab-ucl" role="tab" data-v="ucl" aria-selected="false">Champ. League</button>
+    <button id="tab-table" role="tab" data-v="table" aria-selected="false">Tabelle</button>
+  </nav>
+  <main id="list"></main>
+  <p class="hint">Alle Zeiten deutsche Zeit. Sender nach den TV-Rechten 2026/27 – Free-TV-Spiele (ARD, ZDF, RTL, Sat.1) werden oft erst kurzfristig festgelegt. Champions League: nur Spiele mit deutschen Teams.</p>
+</div>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const TZ = { timeZone: "Europe/Berlin" };
+let data = null, view = "bl";
+try { const h = location.hash.slice(1); if (["bl", "pokal", "ucl", "table"].includes(h)) view = h; } catch (e) {}
+
+function tvClass(t) {
+  if (t.startsWith("evtl")) return "";
+  if (/Sky/.test(t)) return "sky";
+  if (/DAZN/.test(t)) return "dazn";
+  if (/Prime/.test(t)) return "prime";
+  if (/ARD|ZDF|RTL|Sat\.1|Free/.test(t)) return "free";
+  return "";
+}
+function dayLabel(d) {
+  const key = x => x.toLocaleDateString("sv-SE", TZ);
+  const now = new Date(), k = key(d);
+  if (k === key(now)) return "<b>Heute</b>";
+  if (k === key(new Date(now.getTime() + 864e5))) return "<b>Morgen</b>";
+  return d.toLocaleDateString("de-DE", { ...TZ, weekday: "long" }) + " · <b>" + d.toLocaleDateString("de-DE", { ...TZ, day: "2-digit", month: "2-digit" }) + "</b>";
+}
+function renderGames(games) {
+  const upcoming = games.filter(g => new Date(g.date) > Date.now() - 2.5 * 36e5);
+  if (!upcoming.length) return `<p class="empty">In den nächsten drei Wochen keine Spiele.</p>`;
+  let h = "", last = "";
+  for (const g of upcoming) {
+    const d = new Date(g.date), lbl = dayLabel(d);
+    if (lbl !== last) { h += (last ? "</section>" : "") + `<section class="day"><h2>${lbl}</h2>`; last = lbl; }
+    const live = d <= Date.now();
+    const time = live ? "LIVE" : d.toLocaleTimeString("de-DE", { ...TZ, hour: "2-digit", minute: "2-digit" });
+    h += `<article class="game"><div class="time ${live ? "live" : ""}">${time}</div>
+      <div class="teams">${esc(g.home)} <span>–</span> ${esc(g.away)}</div>
+      <div class="tv">${g.tv.map(t => `<i class="${tvClass(t)}">${esc(t)}</i>`).join("")}</div></article>`;
+  }
+  return h + "</section>";
+}
+function renderTable(t) {
+  return `<table><thead><tr><th>#</th><th>Verein</th><th>Sp.</th><th>Diff.</th><th>Pkt.</th></tr></thead><tbody>` +
+    t.map(r => `<tr class="${r.pos <= 4 ? "cl" : r.pos >= 17 ? "down" : ""}"><td>${r.pos}</td><td>${esc(r.name)}</td><td>${r.games}</td>
+      <td>${r.diff > 0 ? "+" : ""}${r.diff}</td><td class="pts">${r.points}</td></tr>`).join("") + `</tbody></table>`;
+}
+function render() {
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === view)));
+  const list = document.getElementById("list");
+  if (!data) return;
+  list.innerHTML = view === "table" ? renderTable(data.table) : renderGames(data[view] || []);
+}
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
+  view = b.dataset.v;
+  try { history.replaceState(null, "", "#" + view); } catch (e) {}
+  render(); window.scrollTo({ top: 0 });
+}));
+/* ---- Live-Daten direkt aus dem Netz (ESPN + OpenLigaDB) ---- */
+const ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer";
+const DAYS = 21;
+// Free-TV-Ausnahmen (Datum in deutscher Zeit + Teamname-Teil)
+const TV_OVERRIDES = [
+  { date: "2026-12-18", team: "Bayern", tv: "Sat.1 (Free-TV)" },
+  { date: "2027-01-08", team: "Dortmund", tv: "Sat.1 (Free-TV)" },
+];
+const getJSON = url => fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+
+function berlinParts(d) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { ...TZ, weekday: "short", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false })
+    .formatToParts(d).map(x => [x.type, x.value]));
+  return { date: `${p.year}-${p.month}-${p.day}`, wd: p.weekday, hm: `${p.hour}:${p.minute}` };
+}
+function tvFor(comp, iso, home, away) {
+  const b = berlinParts(new Date(iso));
+  const o = TV_OVERRIDES.find(o => o.date === b.date && [home, away].some(n => (n || "").toLowerCase().includes(o.team.toLowerCase())));
+  if (o) return [o.tv];
+  if (comp === "bl") {
+    if (b.wd === "Sun") return ["DAZN"];
+    if (b.wd === "Sat" && b.hm === "15:30") return ["Sky", "DAZN Konferenz"];
+    return ["Sky"];
+  }
+  if (comp === "pokal") return ["Sky", "evtl. ARD/ZDF/RTL"];
+  return b.wd === "Tue" && b.hm === "21:00" ? ["DAZN", "Di-Topspiel: Prime Video"] : ["DAZN"];
+}
+function toGame(comp, e) {
+  const c = e.competitions[0];
+  const side = h => c.competitors.find(t => t.homeAway === h)?.team;
+  const DE = { "Cologne": "Köln", "Inter Milan": "Inter Mailand", "Slavia Prague": "Slavia Prag", "D Dresden": "Dynamo Dresden",
+    "Bayern Munich": "Bayern", "Gladbach": "Gladbach", "Man Utd": "Manchester United", "Man City": "Manchester City",
+    "Club Brugge": "FC Brügge", "Atlético": "Atlético Madrid", "Lisbon": "Lissabon", "Nuremberg": "Nürnberg", "Hertha": "Hertha BSC" };
+  const name = t => { const n = t?.shortDisplayName || t?.displayName || "?"; return DE[n] || n; };
+  const home = name(side("home")), away = name(side("away"));
+  return { id: e.id, date: e.date, home, away, state: c.status?.type?.state, ids: c.competitors.map(t => t.team.id), tv: tvFor(comp, e.date, home, away) };
+}
+async function pool(tasks, n = 6) {
+  const out = []; let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < tasks.length) { const k = i++; try { out[k] = await tasks[k](); } catch (e) { out[k] = null; } } }));
+  return out;
+}
+async function loadLive() {
+  const ymd = d => d.toISOString().slice(0, 10).replace(/-/g, "");
+  const dates = Array.from({ length: DAYS }, (_, i) => ymd(new Date(Date.now() + i * 864e5)));
+  const leagues = { bl: "ger.1", pokal: "ger.dfb_pokal", ucl: "uefa.champions" };
+  const tasks = [];
+  for (const [comp, lg] of Object.entries(leagues)) for (const d of dates)
+    tasks.push(() => getJSON(`${ESPN}/${lg}/scoreboard?dates=${d}`).then(j => (j.events || []).map(e => toGame(comp, e))));
+  const season = new Date().getMonth() >= 6 ? new Date().getFullYear() : new Date().getFullYear() - 1;
+  const [teams, table, ...days] = await Promise.all([
+    getJSON(`${ESPN}/ger.1/teams`).catch(() => null),
+    getJSON(`https://api.openligadb.de/getbltable/bl1/${season}`).catch(() => []),
+    ...(await pool(tasks)).map(x => Promise.resolve(x)),
+  ]);
+  const ger = new Set((teams?.sports?.[0]?.leagues?.[0]?.teams || []).map(t => t.team.id));
+  const res = { bl: [], pokal: [], ucl: [] }, seen = new Set();
+  let k = 0;
+  for (const comp of Object.keys(leagues)) for (let i = 0; i < DAYS; i++) {
+    for (const g of days[k] || []) {
+      if (seen.has(g.id) || g.state === "post") continue;
+      if (comp === "ucl" && !g.ids.some(id => ger.has(id))) continue;
+      seen.add(g.id); res[comp].push(g);
+    }
+    k++;
+  }
+  for (const c of Object.keys(res)) res[c].sort((a, b) => a.date.localeCompare(b.date));
+  res.table = (table || []).map((t, i) => ({ pos: i + 1, name: t.shortName || t.teamName, games: t.matches, diff: t.goalDiff, points: t.points }));
+  return res;
+}
+function refresh() {
+  window._last = Date.now();
+  document.getElementById("stand").textContent = "Spielplan wird geladen …";
+  loadLive().then(d => {
+    data = d;
+    const g = new Date();
+    document.getElementById("stand").textContent = "Aktuell, Stand " + g.toLocaleTimeString("de-DE", { ...TZ, hour: "2-digit", minute: "2-digit" }) + " Uhr · zum Aktualisieren Seite neu laden";
+    render();
+  }).catch(() => { document.getElementById("stand").textContent = "Spielplan konnte nicht geladen werden. Bitte Internet prüfen und Seite neu laden."; });
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && data && Date.now() - (window._last || 0) > 15 * 6e4) refresh(); });
+window._last = Date.now();
+refresh();
+render();
+</script>
+
+</body>
+</html>
