@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tipps">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Tipp-Zentrale</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  /* Layout: eine Spalte wie ein Tippschein – Reiter oben, pro Spiel eine Zeile mit dem getippten Ergebnis rechts */
+  :root {
+    --bg: #eef1f4; --card: #ffffff; --line: #d9dfe6; --fg: #14202b; --muted: #5d6b78;
+    --accent: #0b6e4f; --accent-fg: #ffffff; --ok: #1f8a3c; --no: #c62828; --bvb: #fdd800;
+    --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg: #0e141a; --card: #17202a; --line: #263240; --fg: #eaf0f5; --muted: #93a2b1;
+    --accent: #34c38f; --accent-fg: #0b1a12; --ok: #4cc970; --no: #ff6b6b; color-scheme: dark } }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--bg); color: var(--fg); font: 16px/1.45 var(--body);
+    padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .wrap { max-width: 640px; margin: 0 auto; padding-block: 16px 40px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  h1 { font: 700 2.1rem/1 var(--display); text-transform: uppercase; margin: 4px 0 2px; }
+  .stand { color: var(--muted); font-size: .85rem; }
+  nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding-block: 12px; }
+  nav button { font: 600 1.05rem/1.05 var(--display); text-transform: uppercase; letter-spacing: .03em;
+    padding: 12px 4px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
+  nav button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+  nav button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  h2 { font: 700 1.2rem/1.1 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 18px 0 8px; }
+  .tip { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; }
+  .tip + .tip { margin-top: 8px; }
+  .tip.bvb { border-left: 5px solid var(--bvb); }
+  .teams { font-weight: 600; overflow-wrap: anywhere; }
+  .meta { color: var(--muted); font-size: .82rem; }
+  .score { font: 700 2rem/1 var(--display); font-variant-numeric: tabular-nums; text-align: right; }
+  .score small { display: block; font: 500 .72rem/1.2 var(--body); color: var(--muted); text-align: right; }
+  .note { grid-column: 1 / -1; font-size: .82rem; color: var(--muted); }
+  .chks { grid-column: 1 / -1; display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+  .chk { font-size: .78rem; font-weight: 600; padding: 2px 9px; border-radius: 99px; border: 1px solid var(--line); }
+  .chk.ok { color: var(--ok); border-color: var(--ok); }
+  .chk.no { color: var(--no); border-color: var(--no); }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; }
+  .stat b { display: block; font: 700 1.9rem/1 var(--display); font-variant-numeric: tabular-nums; }
+  .stat span { font-size: .8rem; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-variant-numeric: tabular-nums; }
+  th, td { padding: 9px 10px; text-align: right; border-bottom: 1px solid var(--line); font-size: .92rem; }
+  th { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+  th:first-child, td:first-child { text-align: left; }
+  tr:last-child td { border-bottom: 0; }
+  ol.lehren { padding-left: 1.2em; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+  ol.lehren li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: .92rem; }
+  .hint { color: var(--muted); font-size: .82rem; margin-top: 22px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Tipp-Zentrale</h1>
+  <div class="stand" id="stand">Tipps werden geladen …</div>
+  <nav role="tablist" aria-label="Bereich">
+    <button role="tab" data-v="offen" aria-selected="true">Nächste Tipps</button>
+    <button role="tab" data-v="letzte" aria-selected="false">Letzte Runde</button>
+    <button role="tab" data-v="bilanz" aria-selected="false">Bilanz</button>
+  </nav>
+  <main id="list"></main>
+  <p class="hint">Meine eigene Einschätzung nach Analyse von Form, Ausfällen und Markt. Neue Tipps montags, Prüfung freitags. Keine Wettempfehlung. Ergebnis nach 90 Minuten.</p>
+</div>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const TZ = { timeZone: "Europe/Berlin" };
+let data = null, view = "offen";
+const day = iso => new Date(iso).toLocaleDateString("de-DE", { ...TZ, weekday: "short", day: "2-digit", month: "2-digit" });
+const time = iso => new Date(iso).toLocaleTimeString("de-DE", { ...TZ, hour: "2-digit", minute: "2-digit" });
+const isBvb = t => /dortmund/i.test(t.heim + t.gast);
+const pct = (a, n) => n ? Math.round(a / n * 100) + " %" : "–";
+
+function tipRow(t, done) {
+  const chk = (ok, label) => `<span class="chk ${ok ? "ok" : "no"}">${ok ? "✓" : "✗"} ${label}</span>`;
+  return `<article class="tip ${isBvb(t) ? "bvb" : ""}">
+    <div><div class="teams">${esc(t.heim)} – ${esc(t.gast)}</div>
+      <div class="meta">${esc(t.wettbewerb)} · ${day(t.anstoss)}, ${time(t.anstoss)} Uhr</div></div>
+    <div class="score">${esc(done ? t.endergebnis : t.tipp)}<small>${done ? "Tipp " + esc(t.tipp) : esc(t.tore)}</small></div>
+    ${!done && t.geaendert ? `<div class="note">Geändert von ${esc(t.urspruenglich)}${t.grund ? ": " + esc(t.grund) : ""}</div>` : ""}
+    ${done && t.bewertung ? `<div class="chks">${chk(t.bewertung.tendenz, "Tendenz")}${chk(t.bewertung.tore, "Tore")}${chk(t.bewertung.exakt, "genau")}</div>` : ""}
+  </article>`;
+}
+function groupBy(list, done) {
+  let h = "", last = "";
+  for (const t of list) {
+    const k = t.comp === "bl" ? "Bundesliga" : t.comp === "ucl" ? "Champions League" : t.comp === "pokal" ? "DFB-Pokal" : t.wettbewerb;
+    if (k !== last) { h += `<h2>${esc(k)}</h2>`; last = k; }
+    h += tipRow(t, done);
+  }
+  return h || `<p class="meta">Gerade nichts.</p>`;
+}
+function render() {
+  document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === view)));
+  if (!data) return;
+  const el = document.getElementById("list");
+  if (view === "offen") {
+    const order = { bl: 0, pokal: 1, ucl: 2 };
+    const list = data.offen.filter(t => new Date(t.anstoss) > Date.now() - 3 * 36e5)
+      .sort((a, b) => (order[a.comp] ?? 3) - (order[b.comp] ?? 3) || a.anstoss.localeCompare(b.anstoss));
+    el.innerHTML = groupBy(list, false);
+  } else if (view === "letzte") {
+    el.innerHTML = `<p class="meta">Ausgewertet am ${new Date(data.letzteAusgewertet).toLocaleDateString("de-DE")}: Tendenz ${data.bilanz.letzte.tendenz} von ${data.bilanz.letzte.spiele}, Tore ${data.bilanz.letzte.tore}, genaues Ergebnis ${data.bilanz.letzte.exakt}.</p>` + groupBy(data.letzte, true);
+  } else {
+    const g = data.bilanz.gesamt, row = (n, s) => `<tr><td>${n}</td><td>${s.spiele}</td><td>${pct(s.tendenz, s.spiele)}</td><td>${pct(s.tore, s.spiele)}</td><td>${s.exakt}</td></tr>`;
+    el.innerHTML = `<h2>Saison seit 11.10.2026</h2>
+      <div class="stats"><div class="stat"><b>${pct(g.tendenz, g.spiele)}</b><span>Sieger/Remis richtig</span></div>
+      <div class="stat"><b>${pct(g.tore, g.spiele)}</b><span>Tore über/unter 2,5</span></div>
+      <div class="stat"><b>${g.exakt}</b><span>genaue Ergebnisse von ${g.spiele}</span></div></div>
+      <h2>Nach Wettbewerb</h2>
+      <table><thead><tr><th>Wettbewerb</th><th>Spiele</th><th>Tendenz</th><th>Tore</th><th>Genau</th></tr></thead><tbody>
+      ${row("Bundesliga", data.bilanz.bl)}${row("Champions League", data.bilanz.ucl)}${row("DFB-Pokal", data.bilanz.pokal)}</tbody></table>
+      ${data.lehren.length ? `<h2>Was ich gelernt habe</h2><ol class="lehren">${data.lehren.map(l => `<li>${esc(l.text)}</li>`).join("")}</ol>` : ""}`;
+  }
+}
+document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => { view = b.dataset.v; render(); window.scrollTo({ top: 0 }); }));
+fetch("tipps.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  data = d;
+  document.getElementById("stand").textContent = "Stand der Analyse: " + new Date(d.stand).toLocaleDateString("de-DE", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
+  render();
+}).catch(() => { document.getElementById("stand").textContent = "Tipps konnten nicht geladen werden. Bitte später nochmal öffnen."; });
+</script>
+</body>
+</html>
