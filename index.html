@@ -92,8 +92,16 @@
 <script>
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const TZ = { timeZone: "Europe/Berlin" };
-let data = null, view = "bl";
+let data = null, view = "bl", picked = false;
 try { const h = location.hash.slice(1); if (["bl", "pokal", "ucl", "table"].includes(h)) view = h; } catch (e) {}
+/* Beim Öffnen automatisch den Wettbewerb zeigen, der heute als Nächstes spielt (Pokal, Champions League oder Bundesliga). */
+function autoView(d) {
+  const day = x => new Date(x).toLocaleDateString("sv-SE", TZ), today = day(new Date());
+  const todays = ["pokal", "ucl", "bl"].flatMap(c => (d[c] || [])
+    .filter(g => new Date(g.date) > Date.now() - 2.5 * 36e5 && day(g.date) === today).map(g => [g.date, c]));
+  todays.sort((a, b) => a[0].localeCompare(b[0]));
+  return todays.length ? todays[0][1] : null;
+}
 
 function tvClass(t) {
   if (t.startsWith("evtl")) return "";
@@ -137,7 +145,7 @@ function render() {
   list.innerHTML = view === "table" ? renderTable(data.table) : renderGames(data[view] || []);
 }
 document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
-  view = b.dataset.v;
+  view = b.dataset.v; picked = true;
   try { history.replaceState(null, "", "#" + view); } catch (e) {}
   render(); window.scrollTo({ top: 0 });
 }));
@@ -216,6 +224,7 @@ function refresh() {
   document.getElementById("stand").textContent = "Spielplan wird geladen …";
   loadLive().then(d => {
     data = d;
+    if (!picked) { const a = autoView(d); if (a) view = a; }
     const g = new Date();
     document.getElementById("stand").textContent = "Aktuell, Stand " + g.toLocaleTimeString("de-DE", { ...TZ, hour: "2-digit", minute: "2-digit" }) + " Uhr · zum Aktualisieren Seite neu laden";
     render();
