@@ -1,6 +1,6 @@
 {
- "stand": "2026-11-30",
- "exportiert": "2026-12-01T09:12+01:00",
+ "stand": "2026-12-04",
+ "exportiert": "2026-12-04T21:13+01:00",
  "offen": [
   {
    "id": "dfb3-vfb-dre",
@@ -13,7 +13,7 @@
    "sieger": "VfB Stuttgart",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Spiel gespielt (Stuttgart – Dresden 2:1); Tipp unverändert im Archiv, Auswertung am Montag.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -29,7 +29,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": true,
-   "grund": "Kane fällt mit Syndesmoseriss drei bis vier Monate aus (sport1.de, 21.11.). Am 27.11. erneut geprüft, unverändert.",
+   "grund": "Kane fällt mit Syndesmoseriss drei bis vier Monate aus (sport1.de, 21.11.). Am 27.11. erneut geprüft, unverändert. Am 04.12. erneut geprüft, unverändert (Spiel gespielt, Auswertung am Montag).",
    "urspruenglich": "4:0",
    "endergebnis": null,
    "bewertung": null
@@ -45,7 +45,7 @@
    "sieger": "Bayer Leverkusen",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Spiel gespielt (Leverkusen – Leipzig 4:5 n.V.); Tipp unverändert im Archiv, Auswertung am Montag.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -61,7 +61,7 @@
    "sieger": "Borussia Dortmund",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Spiel gespielt (Frankfurt – BVB 5:2); Tipp unverändert im Archiv, Auswertung am Montag.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -77,7 +77,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt (Betano 80,5 %) und Modell (83,8 %) unverändert klar für Bayern; Ausfälle schon im Tipp berücksichtigt, keine harte Neuigkeit.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -93,7 +93,7 @@
    "sieger": "RB Leipzig",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 61,3 % und Modell 63,4 % bestätigen den klaren Favoriten; Gruda-Rote und Ausfälle ändern den Tipp nicht.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -109,7 +109,7 @@
    "sieger": "Bayer Leverkusen",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 72,5 % und Modell 74,8 % unverändert klar; das Pokal-Aus ist keine harte Neuigkeit für dieses Spiel.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -125,7 +125,7 @@
    "sieger": "SC Freiburg",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 51,0 % (vorher 48,7 %) und Modell 51,1 %: weiter knapper Favorit unter 55 %, also ein Tor Abstand.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -141,7 +141,7 @@
    "sieger": "FC Augsburg",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 45,5 % und Modell 46,8 %: weiter knapper Favorit, kein Remis nach Lehre 6.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -157,7 +157,7 @@
    "sieger": "Remis",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 39,5 / 26,9 / 33,6 %: Abstand 6,1 Punkte und Remis über 24 %, die Remis-Regel greift weiter.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -173,7 +173,7 @@
    "sieger": "Eintracht Frankfurt",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 45,5 % und Modell 45,8 %: weiter knapper Favorit; der Pokalsieg gegen den BVB ändert den Markt nicht.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -189,7 +189,7 @@
    "sieger": "Borussia Dortmund",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 57,6 % und Modell 58,7 % für den BVB bestätigen den Montags-Tipp; Karetsas fehlt, Sabitzer ist wieder fit, keine harte Neuigkeit.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -201,12 +201,12 @@
    "heim": "SV Elversberg",
    "gast": "VfB Stuttgart",
    "anstoss": "2026-12-06T17:30+01:00",
-   "tipp": "2:1",
-   "sieger": "SV Elversberg",
+   "tipp": "1:2",
+   "sieger": "VfB Stuttgart",
    "tore": "über 2,5",
-   "geaendert": false,
-   "grund": null,
-   "urspruenglich": null,
+   "geaendert": true,
+   "grund": "Korrektur: Der Montags-Tipp 2:1 war ein Elversberger Sieg, obwohl Markt (50,9 % Stuttgart, Betano 04.12.) und Begründung Stuttgart als Favoriten führten; Lehre 3 und 7 ergeben ein Tor Abstand für Stuttgart.",
+   "urspruenglich": "2:1",
    "endergebnis": null,
    "bewertung": null
   },
@@ -221,7 +221,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 81,2 % (Betway) und Modell 84,2 % bestätigen den klaren Favoriten.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -237,7 +237,7 @@
    "sieger": "Manchester United",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 48,1 % und Modell 46,8 % für United bestätigen den knappen Favoriten.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -253,7 +253,7 @@
    "sieger": "Remis",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 37,5 / 25,0 / 37,5 % und Modell 37,1 / 25,5 / 37,4 %: völlig ausgeglichen, die Remis-Regel greift weiter.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -269,7 +269,7 @@
    "sieger": "VfB Stuttgart",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Markt 55,1 % und Modell 55,2 % unverändert knapp über 55 %.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
