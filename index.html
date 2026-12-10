@@ -177,7 +177,7 @@ function tvFor(comp, iso, home, away) {
     return ["Sky"];
   }
   if (comp === "pokal") return ["Sky", "evtl. ARD/ZDF/RTL"];
-  return b.wd === "Tue" && b.hm === "21:00" ? ["DAZN", "Di-Topspiel: Prime Video"] : ["DAZN"];
+  return b.wd === "Tue" && b.hm === "21:00" ? ["DAZN", "evtl. Prime Video"] : ["DAZN"];
 }
 function toGame(comp, e) {
   const c = e.competitions[0];
