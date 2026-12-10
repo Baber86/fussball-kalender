@@ -118,10 +118,13 @@ function dayLabel(d) {
   if (k === key(new Date(now.getTime() + 864e5))) return "<b>Morgen</b>";
   return d.toLocaleDateString("de-DE", { ...TZ, weekday: "long" }) + " · <b>" + d.toLocaleDateString("de-DE", { ...TZ, day: "2-digit", month: "2-digit" }) + "</b>";
 }
-function renderGames(games) {
-  const upcoming = games.filter(g => new Date(g.date) > Date.now() - 2.5 * 36e5);
-  if (!upcoming.length) return `<p class="empty">In den nächsten drei Wochen keine Spiele.</p>`;
-  let h = "", last = "";
+function renderGames(games, next) {
+  let upcoming = games.filter(g => new Date(g.date) > Date.now() - 2.5 * 36e5), h = "", last = "";
+  if (!upcoming.length) {
+    if (!next || !next.length) return `<p class="empty">In den nächsten drei Wochen keine Spiele.</p>`;
+    h = `<p class="empty">In den nächsten drei Wochen keine Spiele. <b>Nächster Spieltag:</b></p>`;
+    upcoming = next;
+  }
   for (const g of upcoming) {
     const d = new Date(g.date), lbl = dayLabel(d);
     if (lbl !== last) { h += (last ? "</section>" : "") + `<section class="day"><h2>${lbl}</h2>`; last = lbl; }
@@ -142,7 +145,7 @@ function render() {
   document.querySelectorAll("nav button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === view)));
   const list = document.getElementById("list");
   if (!data) return;
-  list.innerHTML = view === "table" ? renderTable(data.table) : renderGames(data[view] || []);
+  list.innerHTML = view === "table" ? renderTable(data.table) : renderGames(data[view] || [], view === "ucl" ? data.uclNext : null);
 }
 document.querySelectorAll("nav button").forEach(b => b.addEventListener("click", () => {
   view = b.dataset.v; picked = true;
@@ -218,8 +221,30 @@ async function loadLive() {
     k++;
   }
   for (const c of Object.keys(res)) res[c].sort((a, b) => a.date.localeCompare(b.date));
+  if (!res.ucl.length) res.uclNext = await nextUcl(ger).catch(() => []);
   res.table = (table || []).map((t, i) => ({ pos: i + 1, name: t.shortName || t.teamName, games: t.matches, diff: t.goalDiff, points: t.points }));
   return res;
+}
+/* Steht in den nächsten drei Wochen kein CL-Spiel mit deutschem Team an, den nächsten Spieltag suchen.
+   ESPN kann keine Zeiträume abfragen, daher einzeln die Dienstage und Mittwoche der nächsten ~5 Monate,
+   immer zwei Wochen auf einmal. Ergebnis: alle deutschen Spiele bis 2 Tage nach dem ersten gefundenen. */
+async function nextUcl(ger) {
+  const cand = [];
+  for (let i = DAYS; i < 150; i++) {
+    const iso = new Date(Date.now() + i * 864e5).toISOString().slice(0, 10);
+    if ([2, 3].includes(new Date(iso + "T12:00Z").getUTCDay())) cand.push(iso.replace(/-/g, ""));
+  }
+  for (let i = 0; i < cand.length; i += 4) {
+    const found = (await Promise.all(cand.slice(i, i + 4).map(d => getJSON(`${ESPN}/uefa.champions/scoreboard?dates=${d}`)
+      .then(j => (j.events || []).map(e => toGame("ucl", e))).catch(() => []))))
+      .flat().filter(g => g.state !== "post" && g.ids.some(id => ger.has(id)));
+    if (found.length) {
+      found.sort((a, b) => a.date.localeCompare(b.date));
+      const first = new Date(found[0].date).getTime();
+      return found.filter(g => new Date(g.date).getTime() - first < 2 * 864e5 + 6 * 36e5);
+    }
+  }
+  return [];
 }
 function refresh() {
   window._last = Date.now();
