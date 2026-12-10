@@ -199,12 +199,14 @@ async function loadLive() {
   for (const [comp, lg] of Object.entries(leagues)) for (const d of dates)
     tasks.push(() => getJSON(`${ESPN}/${lg}/scoreboard?dates=${d}`).then(j => (j.events || []).map(e => toGame(comp, e))));
   const season = new Date().getMonth() >= 6 ? new Date().getFullYear() : new Date().getFullYear() - 1;
-  const [teams, table, ...days] = await Promise.all([
-    getJSON(`${ESPN}/ger.1/teams`).catch(() => null),
+  const [table, ...days] = await Promise.all([
     getJSON(`https://api.openligadb.de/getbltable/bl1/${season}`).catch(() => []),
     ...(await pool(tasks)).map(x => Promise.resolve(x)),
   ]);
-  const ger = new Set((teams?.sports?.[0]?.leagues?.[0]?.teams || []).map(t => t.team.id));
+  /* Deutsche Teams für den CL-Filter: feste ESPN-IDs der Bundesliga 2026/27 plus alle Teams aus den geladenen
+     Bundesliga-Spielen. (ESPNs /teams-Adresse erlaubt keinen Browser-Zugriff (CORS) und fiel deshalb immer aus.) */
+  const ger = new Set(["10388", "11420", "122", "124", "125", "126", "127", "131", "132", "133", "134", "137", "268", "2950", "3307", "3841", "598", "7911"]);
+  for (const g of days.slice(0, DAYS).flat()) if (g) g.ids.forEach(id => ger.add(id));
   const res = { bl: [], pokal: [], ucl: [] }, seen = new Set();
   let k = 0;
   for (const comp of Object.keys(leagues)) for (let i = 0; i < DAYS; i++) {
