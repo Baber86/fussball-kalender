@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-07",
- "exportiert": "2026-12-10T06:21+01:00",
+ "stand": "2026-12-11",
+ "exportiert": "2026-12-11T21:12+01:00",
  "offen": [
   {
    "id": "cl6-bmu-sla",
@@ -77,7 +77,7 @@
    "sieger": "Hamburger SV",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Markt 42,0 / 26,8 / 31,2 %, Modell 41,5 / 26,5 / 32,0 %, Quoten fast unverändert (Montag 42,1 / 26,3 / 31,6 %); beide Teams mit vielen Ausfällen, kein harter Grund für eine Änderung.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -93,7 +93,7 @@
    "sieger": "Borussia Dortmund",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Kobel fehlt nach Knie-OP bis Jahresende (Meyer im Tor), Anton, Svensson und Sabitzer fraglich, dos Santos krank; Markt kaum bewegt (62,6 statt 63,6 %), Modell 62,4 %. Kein harter Grund, den Tipp zu ändern.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -109,7 +109,7 @@
    "sieger": "VfB Stuttgart",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Markt 68,8 % (Montag 70,0 %), Modell 68,9 %; keine neuen Ausfälle gefunden, die Champions-League-Niederlage gegen Lille ändert den Favoritenstatus nicht.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -125,7 +125,7 @@
    "sieger": "RB Leipzig",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Markt Leipzig 50,8 % (Montag 51,3 %), Modell 51,6 %, kaum bewegt; keine neuen Ausfälle gefunden.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -141,7 +141,7 @@
    "sieger": "SC Paderborn",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Abstand der Siegchancen von 11,4 auf 8,4 Punkte geschrumpft (Betano 7,3, Modell 6,9), Grenzfall der Remis-Regel; wegen weniger Zehntelpunkte nicht geändert (Lehre 5).",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -157,7 +157,7 @@
    "sieger": "Remis",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Abstand der Siegchancen von 7,9 auf 8,7 Punkte gestiegen (Betano 7,4, Modell 10,0), Remis weiter bei 24,3 %; Randfall der Remis-Regel, nicht geändert (Lehre 5).",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -173,7 +173,7 @@
    "sieger": "Remis",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Markt 39,3 / 27,5 / 33,2 %, Modell 40,2 / 26,7 / 33,1 %; Remis-Regel greift weiter (Abstand 6,1 Punkte, Remis 27,5 %), keine neuen Ausfälle gefunden.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -189,7 +189,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Bayern-Siegchance im Markt von 63,9 auf 57,1 % und im Modell von 63,3 auf 51,6 % gesunken (3:5 gegen Slavia, Olise fraglich); Bayern bleibt Favorit, Lehre 8 hält den Tipp bei einem Tor Abstand, deshalb unverändert.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -205,7 +205,7 @@
    "sieger": "Bayer Leverkusen",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": null,
+   "grund": "Am 11.12. geprüft: Markt Leverkusen 52,8 % (Montag 51,4 %), Modell 52,0 %, Remis 22,5 %; keine neuen Ausfälle gefunden, keine Änderung.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
