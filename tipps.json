@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-14",
- "exportiert": "2026-12-14T21:12+01:00",
+ "stand": "2026-12-18",
+ "exportiert": "2026-12-18T21:12+01:00",
  "offen": [
   {
    "id": "bl14-bmu-svw",
@@ -13,7 +13,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 70,1 / 16,1 / 13,8 %, Modell 71,3 / 15,2 / 13,5 %.",
+   "grund": "Am 18.12. geprüft: Markt 71,0 / 16,1 / 12,9 % (Montag 70,1 %), Modell 73,7 % (Montag 71,3 %); Bayern leicht stärker eingeschätzt. Olise fraglich, Kimmich gesperrt, Kane, Musiala, Neuer fehlen (buli-tipphilfe.de, 17.12.); Lehre 8 hält den Tipp bei einem Tor Abstand mit Gegentor, keine harte Neuigkeit.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -29,7 +29,7 @@
    "sieger": "Bayer Leverkusen",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 65,1 / 18,4 / 16,5 %, Modell 65,7 / 17,1 / 17,2 %.",
+   "grund": "Am 18.12. geprüft: Markt 65,1 / 17,6 / 17,3 % (Montag 65,1 %), Modell 65,2 %; unverändert klarer Favorit über 60 %, also zwei Tore Abstand (Lehre 7). Ausfälle bei Leverkusen (Andrich, Terrier, Eichhorn) und Frankfurt (Koch, Højlund, Ngankam) kein harter Grund.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -45,7 +45,7 @@
    "sieger": "FC Augsburg",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 58,2 / 20,9 / 20,9 %, Modell 59,0 / 20,5 / 20,5 %.",
+   "grund": "Am 18.12. geprüft: Markt 58,7 / 21,1 / 20,2 % (Montag 58,2 %), Modell 59,2 %; praktisch unverändert, ein Tor Abstand bleibt (Lehre 3 und 7). Keine neue Ausfallmeldung mit Gewicht.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -61,7 +61,7 @@
    "sieger": "FSV Mainz 05",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 50,3 / 23,9 / 25,8 %, Modell 49,3 / 24,3 / 26,4 %.",
+   "grund": "Am 18.12. geprüft: Markt 48,6 / 24,3 / 27,0 % (Montag 50,3 %), Modell 47,6 / 24,7 / 27,7 %; Abstand 21,6 Punkte, kein Remis (Lehre 2), Mainz bleibt knapper Favorit. Viele Kölner Ausfälle, aber schon im Markt; keine Änderung.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -77,7 +77,7 @@
    "sieger": "SV Elversberg",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 51,6 / 23,9 / 24,5 %, Modell 52,2 / 23,4 / 24,4 %.",
+   "grund": "Am 18.12. geprüft: Markt 53,0 / 23,5 / 23,5 % (Montag 51,6 %), Modell 54,7 %; Elversberg bleibt Favorit, Abstand 29,5 Punkte, kein Remis; ein Tor Abstand (Lehre 3 und 7).",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -93,7 +93,7 @@
    "sieger": "RB Leipzig",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 42,5 / 23,3 / 34,2 %, Modell 42,8 / 23,1 / 34,1 %.",
+   "grund": "Am 18.12. geprüft: Markt 48,0 / 22,9 / 29,1 % (Montag 42,5 / 23,3 / 34,2 %), Modell 47,6 / 22,7 / 29,7 %: Leipzig noch klarer Favorit, aber weiter unter 55 %, also ein Tor Abstand; Abstand 18,9 Punkte, kein Remis (Lehre 2). Nmecha gesperrt und Kobel fehlen (schon bekannt), Sabitzer fit, Svensson offen (bvbwld.de, 18.12.); Tipp bleibt, da Leipzig schon am Montag der Favorit war (Lehre 5).",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -109,7 +109,7 @@
    "sieger": "SC Freiburg",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 47,3 / 24,2 / 28,5 %, Modell 46,9 / 24,3 / 28,8 %.",
+   "grund": "Am 18.12. geprüft: Markt 49,8 / 24,0 / 26,2 % (Montag 47,3 %), Modell 49,3 %; Freiburg leicht stärker, Abstand 23,6 Punkte, kein Remis; ein Tor Abstand.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -125,7 +125,7 @@
    "sieger": "TSG Hoffenheim",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 24,3 / 22,6 / 53,1 %, Modell 24,6 / 22,8 / 52,6 %.",
+   "grund": "Am 18.12. geprüft: Markt 24,2 / 22,0 / 53,8 % (Montag 53,1 %), Modell 53,7 %; Hoffenheim bleibt Favorit, trotz der Sperren (Burger, Kabak) und Kramarić fraglich hat sich der Markt kaum bewegt; ein Tor Abstand.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -141,7 +141,7 @@
    "sieger": "FC Schalke 04",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Erster Tipp am 14.12.: Markt 43,7 / 25,3 / 31,0 %, Modell 43,9 / 25,4 / 30,7 %.",
+   "grund": "Am 18.12. geprüft: Markt 44,3 / 25,0 / 30,7 % (Montag 43,7 %), Modell 44,2 %; Abstand 13,6 Punkte über der Remis-Grenze (Lehre 2); ein Tor Abstand.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
