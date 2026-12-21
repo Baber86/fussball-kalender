@@ -1,7 +1,217 @@
 {
- "stand": "2026-12-18",
- "exportiert": "2026-12-18T21:12+01:00",
+ "stand": "2026-12-21",
+ "exportiert": "2026-12-21T21:13+01:00",
  "offen": [
+  {
+   "id": "bl15-bvb-m05",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "Borussia Dortmund",
+   "gast": "FSV Mainz 05",
+   "anstoss": "2027-01-08T20:30+01:00",
+   "tipp": "2:1",
+   "sieger": "Borussia Dortmund",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 57,9 / 21,6 / 20,5 %, Modell 57,7 / 21,8 / 20,5 %: Der BVB ist klarer, aber mit unter 60 % kein überragender Favorit, deshalb nach Lehre 7 ein Tor Abstand. Mainz (Platz 12, 17 Punkte) traf in den letzten fünf Spielen jedes Mal über 2,5 Tore (oddslot.com), und beim BVB fehlen mit Anton (Rot) und Ryerson (Gelb-Rot) zwei Abwehrspieler; deshalb plane ich ein Mainzer Tor ein. Kein Remis nach Lehre 2 (Abstand 37,4 Punkte).",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-vfb-fca",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "VfB Stuttgart",
+   "gast": "FC Augsburg",
+   "anstoss": "2027-01-09T15:30+01:00",
+   "tipp": "2:1",
+   "sieger": "VfB Stuttgart",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 53,2 / 20,6 / 26,2 %, Modell 52,1 / 21,6 / 26,3 %: Stuttgart ist mit gut 53 % nur knapper Favorit, also ein Tor Abstand (Lehre 7) und kein Remis (Abstand 27 Punkte, Lehre 2). Stuttgart verlor zuletzt 1:2 in Freiburg, Augsburg gewann 3:2 gegen Paderborn.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-tsg-sve",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "TSG Hoffenheim",
+   "gast": "SV Elversberg",
+   "anstoss": "2027-01-09T15:30+01:00",
+   "tipp": "2:1",
+   "sieger": "TSG Hoffenheim",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 56,4 / 20,8 / 22,8 %, Modell 56,7 / 20,8 / 22,5 %: Hoffenheim (Platz 9) schlug Union zuletzt 5:1, Elversberg (Platz 7) holte ein 1:1 gegen den HSV. Der Favorit liegt unter 60 %, also ein Tor Abstand (Lehre 7); Elversberg traf zuletzt regelmäßig (4:1 in Paderborn am 12.12.), deshalb ein Gästetor.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-sge-sch",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "Eintracht Frankfurt",
+   "gast": "FC Schalke 04",
+   "anstoss": "2027-01-09T15:30+01:00",
+   "tipp": "3:1",
+   "sieger": "Eintracht Frankfurt",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 59,8 / 20,9 / 19,3 %, Modell 60,2 / 20,8 / 19,0 %: Frankfurt liegt bei etwa 60 %, also zwei Tore Abstand (Lehre 7). Frankfurt verlor zuletzt 1:4 in Leverkusen, Schalke gewann 2:1 gegen Gladbach.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-koe-scf",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "1. FC Köln",
+   "gast": "SC Freiburg",
+   "anstoss": "2027-01-09T15:30+01:00",
+   "tipp": "1:2",
+   "sieger": "SC Freiburg",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 31,6 / 26,3 / 42,1 %, Modell 31,6 / 26,2 / 42,2 %: Freiburg (Platz 2, 30 Punkte) ist Favorit mit gut 42 %, also unter 55 % und nur ein Tor Abstand (Lehre 7). Das Remis liegt bei 26,3 %, der Abstand zwischen Köln und Freiburg bei 10,5 Punkten, damit knapp außerhalb meiner Remis-Regel (unter 8 Punkte, Lehre 2). Köln spielte zuletzt 2:2 in Mainz, Freiburg gewann 2:1 gegen Stuttgart.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-pad-rbl",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "SC Paderborn",
+   "gast": "RB Leipzig",
+   "anstoss": "2027-01-09T15:30+01:00",
+   "tipp": "1:3",
+   "sieger": "RB Leipzig",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 19,5 / 19,9 / 60,5 %, Modell 19,2 / 19,2 / 61,6 %: Leipzig ist Favorit mit rund 61 %, also zwei Tore Abstand (Lehre 7). Leipzig gewann zuletzt 2:0 gegen den BVB, der ab der 36. Minute nur zu zehnt war; Paderborn (Platz 15) verlor 2:3 in Augsburg und traf dort zweimal.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-bmg-bmu",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "Borussia Mönchengladbach",
+   "gast": "FC Bayern München",
+   "anstoss": "2027-01-09T18:30+01:00",
+   "tipp": "1:2",
+   "sieger": "FC Bayern München",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 12,7 / 15,8 / 71,5 %, Modell 12,1 / 14,5 / 73,4 %: Bayern ist klarer Favorit, aber ohne Kane (frühestens Mitte Februar zurück, dpa 13.12.) und unter 80 %: Nach Lehre 8 nur ein Tor Abstand und ein Gegentor eingeplant. Bayern gewann zuletzt 2:0 gegen Bremen ohne Gegentor, Gladbach ist Letzter (6 Punkte) und verlor 1:2 in Schalke.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-svw-uni",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "Werder Bremen",
+   "gast": "Union Berlin",
+   "anstoss": "2027-01-10T15:30+01:00",
+   "tipp": "3:1",
+   "sieger": "Werder Bremen",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 60,2 / 20,5 / 19,3 %, Modell 60,6 / 21,0 / 18,4 %: Bremen liegt bei etwa 60 %, also zwei Tore Abstand (Lehre 7). Union ist Vorletzter (7 Punkte) und verlor zuletzt 1:5 gegen Hoffenheim, Bremen 0:2 in München; ein Unter-2,5-Tipp ist nicht belegt (Lehre 1).",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "bl15-hsv-lev",
+   "wettbewerb": "Bundesliga (Spieltag 15)",
+   "comp": "bl",
+   "heim": "Hamburger SV",
+   "gast": "Bayer Leverkusen",
+   "anstoss": "2027-01-10T17:30+01:00",
+   "tipp": "1:3",
+   "sieger": "Bayer Leverkusen",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 16,2 / 18,8 / 65,0 %, Modell 16,3 / 18,3 / 65,4 %: Leverkusen (Tabellenführer, 31 Punkte) liegt bei 65 %, also zwei Tore Abstand (Lehre 7). Der HSV (Platz 14) kam zuletzt nur zu einem 1:1 in Elversberg, Leverkusen gewann 4:1 gegen Frankfurt.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "cl7-avl-bvb",
+   "wettbewerb": "Champions League (Ligaphase, Spieltag 7)",
+   "comp": "ucl",
+   "heim": "Aston Villa",
+   "gast": "Borussia Dortmund",
+   "anstoss": "2027-01-19T21:00+01:00",
+   "tipp": "2:1",
+   "sieger": "Aston Villa",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 47,7 / 25,1 / 27,2 %, Modell 47,2 / 25,2 / 27,6 %: Villa ist zu Hause mit knapp 48 % Favorit, aber unter 55 %, also ein Tor Abstand (Lehre 7) und kein Remis (Abstand 20,5 Punkte, Lehre 2). Vier Wochen vor dem Spiel, die Quoten sind gemischt und der Kader des BVB noch nicht absehbar; ich prüfe den Tipp am Montag, 18.01. Hinweis zu Lehre 1: In der Champions League blieben bisher 9 von 19 Spiele unter 2,5, noch keine Regel.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "cl7-vfb-bru",
+   "wettbewerb": "Champions League (Ligaphase, Spieltag 7)",
+   "comp": "ucl",
+   "heim": "VfB Stuttgart",
+   "gast": "FC Brügge",
+   "anstoss": "2027-01-19T21:00+01:00",
+   "tipp": "2:1",
+   "sieger": "VfB Stuttgart",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 50,6 / 23,5 / 26,0 %, Modell 48,9 / 23,0 / 28,1 %: Stuttgart ist mit etwa 51 % knapper Favorit, also ein Tor Abstand (Lehre 7). Stuttgart blieb in allen vier getippten Champions-League-Spielen unter 2,5 Tore und erzielte dort zusammen nur ein Tor; weil ich für Brügge keine Torzahlen geprüft habe, tippe ich nach Lehre 1 trotzdem über 2,5. Das ist der unsicherste Tipp dieser Woche.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "cl7-man-bmu",
+   "wettbewerb": "Champions League (Ligaphase, Spieltag 7)",
+   "comp": "ucl",
+   "heim": "Manchester United",
+   "gast": "FC Bayern München",
+   "anstoss": "2027-01-20T21:00+01:00",
+   "tipp": "1:2",
+   "sieger": "FC Bayern München",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 29,6 / 23,1 / 47,3 %: Bayern ist mit gut 47 % knapper Favorit auswärts, also unter 55 % und nur ein Tor Abstand (Lehre 7), dazu mit Gegentor (Lehre 8, Kane fehlt weiter, frühestens Mitte Februar laut dpa vom 13.12.). Manchester United spielte am 08.12. in der Champions League 1:1 gegen Leipzig.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  },
+  {
+   "id": "cl7-rbl-sha",
+   "wettbewerb": "Champions League (Ligaphase, Spieltag 7)",
+   "comp": "ucl",
+   "heim": "RB Leipzig",
+   "gast": "Schachtar Donezk",
+   "anstoss": "2027-01-20T21:00+01:00",
+   "tipp": "3:1",
+   "sieger": "RB Leipzig",
+   "tore": "über 2,5",
+   "geaendert": false,
+   "grund": "Neu am 21.12.: Markt 63,7 / 19,5 / 16,8 %: Leipzig ist mit knapp 64 % klarer Favorit, also zwei Tore Abstand (Lehre 7). Leipzig verlor am 12.12. 1:4 in Köln und gewann am 19.12. 2:0 gegen den BVB; Schachtar gewann am 09.12. 3:0 in Bratislava.",
+   "urspruenglich": null,
+   "endergebnis": null,
+   "bewertung": null
+  }
+ ],
+ "letzte": [
   {
    "id": "bl14-bmu-svw",
    "wettbewerb": "Bundesliga (Spieltag 14)",
@@ -15,8 +225,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 71,0 / 16,1 / 12,9 % (Montag 70,1 %), Modell 73,7 % (Montag 71,3 %); Bayern leicht stärker eingeschätzt. Olise fraglich, Kimmich gesperrt, Kane, Musiala, Neuer fehlen (buli-tipphilfe.de, 17.12.); Lehre 8 hält den Tipp bei einem Tor Abstand mit Gegentor, keine harte Neuigkeit.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "2:0",
+   "bewertung": {
+    "tendenz": true,
+    "tore": false,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-lev-sge",
@@ -31,8 +246,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 65,1 / 17,6 / 17,3 % (Montag 65,1 %), Modell 65,2 %; unverändert klarer Favorit über 60 %, also zwei Tore Abstand (Lehre 7). Ausfälle bei Leverkusen (Andrich, Terrier, Eichhorn) und Frankfurt (Koch, Højlund, Ngankam) kein harter Grund.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "4:1",
+   "bewertung": {
+    "tendenz": true,
+    "tore": true,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-fca-pad",
@@ -47,8 +267,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 58,7 / 21,1 / 20,2 % (Montag 58,2 %), Modell 59,2 %; praktisch unverändert, ein Tor Abstand bleibt (Lehre 3 und 7). Keine neue Ausfallmeldung mit Gewicht.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "3:2",
+   "bewertung": {
+    "tendenz": true,
+    "tore": true,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-m05-koe",
@@ -63,8 +288,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 48,6 / 24,3 / 27,0 % (Montag 50,3 %), Modell 47,6 / 24,7 / 27,7 %; Abstand 21,6 Punkte, kein Remis (Lehre 2), Mainz bleibt knapper Favorit. Viele Kölner Ausfälle, aber schon im Markt; keine Änderung.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "2:2",
+   "bewertung": {
+    "tendenz": false,
+    "tore": true,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-sve-hsv",
@@ -79,8 +309,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 53,0 / 23,5 / 23,5 % (Montag 51,6 %), Modell 54,7 %; Elversberg bleibt Favorit, Abstand 29,5 Punkte, kein Remis; ein Tor Abstand (Lehre 3 und 7).",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "1:1",
+   "bewertung": {
+    "tendenz": false,
+    "tore": false,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-rbl-bvb",
@@ -95,8 +330,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 48,0 / 22,9 / 29,1 % (Montag 42,5 / 23,3 / 34,2 %), Modell 47,6 / 22,7 / 29,7 %: Leipzig noch klarer Favorit, aber weiter unter 55 %, also ein Tor Abstand; Abstand 18,9 Punkte, kein Remis (Lehre 2). Nmecha gesperrt und Kobel fehlen (schon bekannt), Sabitzer fit, Svensson offen (bvbwld.de, 18.12.); Tipp bleibt, da Leipzig schon am Montag der Favorit war (Lehre 5).",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "2:0",
+   "bewertung": {
+    "tendenz": true,
+    "tore": false,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-scf-vfb",
@@ -111,8 +351,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 49,8 / 24,0 / 26,2 % (Montag 47,3 %), Modell 49,3 %; Freiburg leicht stärker, Abstand 23,6 Punkte, kein Remis; ein Tor Abstand.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "2:1",
+   "bewertung": {
+    "tendenz": true,
+    "tore": true,
+    "exakt": true,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-uni-tsg",
@@ -127,8 +372,13 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 24,2 / 22,0 / 53,8 % (Montag 53,1 %), Modell 53,7 %; Hoffenheim bleibt Favorit, trotz der Sperren (Burger, Kabak) und Kramarić fraglich hat sich der Markt kaum bewegt; ein Tor Abstand.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
+   "endergebnis": "1:5",
+   "bewertung": {
+    "tendenz": true,
+    "tore": true,
+    "exakt": false,
+    "ausgewertet": "2026-12-21"
+   }
   },
   {
    "id": "bl14-sch-bmg",
@@ -143,304 +393,34 @@
    "geaendert": false,
    "grund": "Am 18.12. geprüft: Markt 44,3 / 25,0 / 30,7 % (Montag 43,7 %), Modell 44,2 %; Abstand 13,6 Punkte über der Remis-Grenze (Lehre 2); ein Tor Abstand.",
    "urspruenglich": null,
-   "endergebnis": null,
-   "bewertung": null
-  }
- ],
- "letzte": [
-  {
-   "id": "cl6-bmu-sla",
-   "wettbewerb": "Champions League (Ligaphase, Spieltag 6)",
-   "comp": "ucl",
-   "heim": "FC Bayern München",
-   "gast": "Slavia Prag",
-   "anstoss": "2026-12-08T21:00+01:00",
-   "tipp": "3:0",
-   "sieger": "FC Bayern München",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 07.12. geprüft: Modell 85,6 %, Markt 81,2 % (04.12.); Bayern gewann am Freitag 1:0 gegen Paderborn. Nach Lehre 8 (über 80 %: höchstens zwei Tore Abstand, höchstens drei Bayern-Tore) bleibt 3:0 stehen.",
-   "urspruenglich": null,
-   "endergebnis": "3:5",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "cl6-man-rbl",
-   "wettbewerb": "Champions League (Ligaphase, Spieltag 6)",
-   "comp": "ucl",
-   "heim": "Manchester United",
-   "gast": "RB Leipzig",
-   "anstoss": "2026-12-08T21:00+01:00",
-   "tipp": "2:1",
-   "sieger": "Manchester United",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 07.12. geprüft: Modell 47,9 / 22,5 / 29,6 %, Markt 48,1 % für United; Leipzig verlor am Samstag 1:3 gegen Mainz. Ein Tor Abstand bleibt.",
-   "urspruenglich": null,
-   "endergebnis": "1:1",
-   "bewertung": {
-    "tendenz": false,
-    "tore": false,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "cl6-bvb-int",
-   "wettbewerb": "Champions League (Ligaphase, Spieltag 6)",
-   "comp": "ucl",
-   "heim": "Borussia Dortmund",
-   "gast": "Inter Mailand",
-   "anstoss": "2026-12-09T21:00+01:00",
-   "tipp": "2:2",
-   "sieger": "Remis",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 07.12. geprüft: Modell 38,2 / 24,8 / 37,0 %, Markt 37,5 / 25,0 / 37,5 %; der BVB gewann das Derby 1:0, Anton und Ryerson (krank) und Svensson (Hüfte) sind fraglich. Die Remis-Regel greift weiter (Lehre 2).",
-   "urspruenglich": null,
    "endergebnis": "2:1",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "cl6-vfb-lil",
-   "wettbewerb": "Champions League (Ligaphase, Spieltag 6)",
-   "comp": "ucl",
-   "heim": "VfB Stuttgart",
-   "gast": "Lille OSC",
-   "anstoss": "2026-12-09T21:00+01:00",
-   "tipp": "2:1",
-   "sieger": "VfB Stuttgart",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 07.12. geprüft: Modell 51,9 / 23,4 / 24,7 %, Markt 55,1 % (04.12.); Stuttgart verlor am Sonntag 2:5 in Elversberg. Favorit unter 55 %: ein Tor Abstand bleibt.",
-   "urspruenglich": null,
-   "endergebnis": "0:1",
-   "bewertung": {
-    "tendenz": false,
-    "tore": false,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-hsv-sch",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "Hamburger SV",
-   "gast": "FC Schalke 04",
-   "anstoss": "2026-12-11T20:30+01:00",
-   "tipp": "2:1",
-   "sieger": "Hamburger SV",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Markt 42,0 / 26,8 / 31,2 %, Modell 41,5 / 26,5 / 32,0 %, Quoten fast unverändert (Montag 42,1 / 26,3 / 31,6 %); beide Teams mit vielen Ausfällen, kein harter Grund für eine Änderung.",
-   "urspruenglich": null,
-   "endergebnis": "1:3",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-bvb-fca",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "Borussia Dortmund",
-   "gast": "FC Augsburg",
-   "anstoss": "2026-12-12T15:30+01:00",
-   "tipp": "3:1",
-   "sieger": "Borussia Dortmund",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Kobel fehlt nach Knie-OP bis Jahresende (Meyer im Tor), Anton, Svensson und Sabitzer fraglich, dos Santos krank; Markt kaum bewegt (62,6 statt 63,6 %), Modell 62,4 %. Kein harter Grund, den Tipp zu ändern.",
-   "urspruenglich": null,
-   "endergebnis": "4:2",
-   "bewertung": {
-    "tendenz": true,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-vfb-uni",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "VfB Stuttgart",
-   "gast": "Union Berlin",
-   "anstoss": "2026-12-12T15:30+01:00",
-   "tipp": "3:1",
-   "sieger": "VfB Stuttgart",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Markt 68,8 % (Montag 70,0 %), Modell 68,9 %; keine neuen Ausfälle gefunden, die Champions-League-Niederlage gegen Lille ändert den Favoritenstatus nicht.",
-   "urspruenglich": null,
-   "endergebnis": "2:1",
-   "bewertung": {
-    "tendenz": true,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-koe-rbl",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "1. FC Köln",
-   "gast": "RB Leipzig",
-   "anstoss": "2026-12-12T15:30+01:00",
-   "tipp": "1:2",
-   "sieger": "RB Leipzig",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Markt Leipzig 50,8 % (Montag 51,3 %), Modell 51,6 %, kaum bewegt; keine neuen Ausfälle gefunden.",
-   "urspruenglich": null,
-   "endergebnis": "4:1",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-pad-sve",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "SC Paderborn",
-   "gast": "SV Elversberg",
-   "anstoss": "2026-12-12T15:30+01:00",
-   "tipp": "2:1",
-   "sieger": "SC Paderborn",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Abstand der Siegchancen von 11,4 auf 8,4 Punkte geschrumpft (Betano 7,3, Modell 6,9), Grenzfall der Remis-Regel; wegen weniger Zehntelpunkte nicht geändert (Lehre 5).",
-   "urspruenglich": null,
-   "endergebnis": "1:4",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-bmg-sge",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "Borussia Mönchengladbach",
-   "gast": "Eintracht Frankfurt",
-   "anstoss": "2026-12-12T18:30+01:00",
-   "tipp": "2:2",
-   "sieger": "Remis",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Abstand der Siegchancen von 7,9 auf 8,7 Punkte gestiegen (Betano 7,4, Modell 10,0), Remis weiter bei 24,3 %; Randfall der Remis-Regel, nicht geändert (Lehre 5).",
-   "urspruenglich": null,
-   "endergebnis": "2:2",
    "bewertung": {
     "tendenz": true,
     "tore": true,
     "exakt": true,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-m05-scf",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "FSV Mainz 05",
-   "gast": "SC Freiburg",
-   "anstoss": "2026-12-13T15:30+01:00",
-   "tipp": "2:2",
-   "sieger": "Remis",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Markt 39,3 / 27,5 / 33,2 %, Modell 40,2 / 26,7 / 33,1 %; Remis-Regel greift weiter (Abstand 6,1 Punkte, Remis 27,5 %), keine neuen Ausfälle gefunden.",
-   "urspruenglich": null,
-   "endergebnis": "1:4",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-tsg-bmu",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "TSG Hoffenheim",
-   "gast": "FC Bayern München",
-   "anstoss": "2026-12-13T17:30+01:00",
-   "tipp": "1:2",
-   "sieger": "FC Bayern München",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Bayern-Siegchance im Markt von 63,9 auf 57,1 % und im Modell von 63,3 auf 51,6 % gesunken (3:5 gegen Slavia, Olise fraglich); Bayern bleibt Favorit, Lehre 8 hält den Tipp bei einem Tor Abstand, deshalb unverändert.",
-   "urspruenglich": null,
-   "endergebnis": "3:1",
-   "bewertung": {
-    "tendenz": false,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
-   }
-  },
-  {
-   "id": "bl13-svw-lev",
-   "wettbewerb": "Bundesliga (Spieltag 13)",
-   "comp": "bl",
-   "heim": "Werder Bremen",
-   "gast": "Bayer Leverkusen",
-   "anstoss": "2026-12-13T19:30+01:00",
-   "tipp": "1:2",
-   "sieger": "Bayer Leverkusen",
-   "tore": "über 2,5",
-   "geaendert": false,
-   "grund": "Am 11.12. geprüft: Markt Leverkusen 52,8 % (Montag 51,4 %), Modell 52,0 %, Remis 22,5 %; keine neuen Ausfälle gefunden, keine Änderung.",
-   "urspruenglich": null,
-   "endergebnis": "0:3",
-   "bewertung": {
-    "tendenz": true,
-    "tore": true,
-    "exakt": false,
-    "ausgewertet": "2026-12-14"
+    "ausgewertet": "2026-12-21"
    }
   }
  ],
- "letzteAusgewertet": "2026-12-14",
+ "letzteAusgewertet": "2026-12-21",
  "bilanz": {
   "gesamt": {
-   "spiele": 99,
-   "tendenz": 53,
-   "tore": 66,
-   "exakt": 13
+   "spiele": 108,
+   "tendenz": 60,
+   "tore": 72,
+   "exakt": 15
   },
   "letzte": {
-   "spiele": 13,
-   "tendenz": 4,
-   "tore": 11,
-   "exakt": 1
+   "spiele": 9,
+   "tendenz": 7,
+   "tore": 6,
+   "exakt": 2
   },
   "bl": {
-   "spiele": 72,
-   "tendenz": 38,
-   "tore": 49,
-   "exakt": 12
+   "spiele": 81,
+   "tendenz": 45,
+   "tore": 55,
+   "exakt": 14
   },
   "ucl": {
    "spiele": 19,
@@ -482,7 +462,7 @@
   },
   {
    "nr": 8,
-   "text": "Bayern ohne Kane (Syndesmoseriss seit dem Köln-Spiel am 20.11.): in Liga und Champions League keine hohen Siege tippen. Gegner, denen der Markt weniger als etwa 80 % Bayern-Sieg gibt: ein Tor Abstand (Lehre 8 hat hier Vorrang vor Lehre 7), sonst höchstens zwei Tore Abstand; nie mehr als drei Bayern-Tore. Ein Bayern-Gegentor immer einplanen. Vorläufig."
+   "text": "Bayern ohne Kane (Syndesmoseriss seit dem Köln-Spiel am 20.11., Rückkehr frühestens Mitte Februar laut dpa vom 13.12.): in Liga und Champions League keine hohen Siege tippen. Gegner, denen der Markt weniger als etwa 80 % Bayern-Sieg gibt: ein Tor Abstand (Lehre 8 hat hier Vorrang vor Lehre 7), sonst höchstens zwei Tore Abstand; nie mehr als drei Bayern-Tore. Ein Bayern-Gegentor meist einplanen (4 von 7 Spielen ohne Kane). Vorläufig."
   }
  ]
 }
