@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-28",
- "exportiert": "2026-12-28T21:13+01:00",
+ "stand": "2027-01-01",
+ "exportiert": "2027-01-01T21:12+01:00",
  "offen": [
   {
    "id": "bl15-bvb-m05",
@@ -13,7 +13,7 @@
    "sieger": "Borussia Dortmund",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 57,9 / 21,6 / 20,5 % (Montag 57,9 / 21,6 / 20,5 %), Modell 58,0 / 21,7 / 20,3 % (Montag 57,7 / 21,8 / 20,5 %). Anton ist für drei Spiele gesperrt (DFB 22.12.: Mainz, Köln, Freiburg), Ryerson nur gegen Mainz (ran.joyn.de/SID, sport1.de); Quoten gleich, Modell fast gleich, Zweitquelle oddslot.com (BC.Game 1,64 / 4,30 / 4,60) passt. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 57,9 / 21,6 / 20,5 % (unverändert seit Montag), Modell 57,8 / 21,8 / 20,4 % (28.12.: 57,7 / 21,9 / 20,4); zweite Sicht oddslot.com (31.12.) 57,5 / 21,9 / 20,5 %. Anton (drei Spiele) und Ryerson (Mainz) weiter gesperrt; Kobel laut BILD (27.12.) wieder im Training und für Mainz vorgesehen, 20 Minuten (26.12.) nennt den 02.01. als Trainingseinstieg; Mainzer Ausfälle laut fotmob.com (28.12.): Kohr, Sano, Potulski, Katompa. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -29,7 +29,7 @@
    "sieger": "VfB Stuttgart",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 53,1 / 20,7 / 26,3 % (Montag 53,2 / 20,6 / 26,2 %), Modell 52,0 / 21,5 / 26,5 % (Montag 52,1 / 21,6 / 26,3 %). Markt leicht bewegt (Stuttgart 53,2 auf 53,1 %), keine neue Ausfall-Meldung geprüft. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 52,6 / 21,4 / 26,0 % (25.12.: 53,1 / 20,7 / 26,3 %), Modell 51,8 / 21,6 / 26,6 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -45,7 +45,7 @@
    "sieger": "TSG Hoffenheim",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 57,2 / 20,7 / 22,1 % (Montag 56,4 / 20,8 / 22,8 %), Modell 57,3 / 20,6 / 22,1 % (Montag 56,7 / 20,8 / 22,5 %). Markt leicht bewegt (Hoffenheim 56,4 auf 57,2 %), keine neue Ausfall-Meldung geprüft. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 57,2 / 20,7 / 22,1 % (25.12.: 57,2 / 20,7 / 22,1 %), Modell 57,6 / 20,5 / 21,9 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -61,7 +61,7 @@
    "sieger": "Eintracht Frankfurt",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 59,8 / 20,9 / 19,3 % (Montag 59,8 / 20,9 / 19,3 %), Modell 60,5 / 20,5 / 19,0 % (Montag 60,2 / 20,8 / 19,0 %). Quoten unverändert; betstudy.com nennt eine Computerprognose von 83 / 11 / 6 %, die deutlich vom Markt abweicht und keine Quote ist, ich nutze sie nicht. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 59,8 / 20,9 / 19,3 % (25.12.: 59,8 / 20,9 / 19,3 %), Modell 60,5 / 20,5 / 19,0 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -77,7 +77,7 @@
    "sieger": "SC Freiburg",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 31,6 / 26,3 / 42,1 % (Montag 31,6 / 26,3 / 42,1 %), Modell 31,3 / 26,3 / 42,4 % (Montag 31,6 / 26,2 / 42,2 %). Quoten unverändert; Remis-Regel (Lehre 2) greift weiter nicht (Abstand 10,5 Punkte). Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 31,6 / 26,3 / 42,1 % (25.12.: 31,6 / 26,3 / 42,1 %), Modell 31,3 / 26,3 / 42,4 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -93,7 +93,7 @@
    "sieger": "RB Leipzig",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 18,8 / 18,8 / 62,4 % (Montag 19,5 / 19,9 / 60,5 %), Modell 18,2 / 18,5 / 63,3 % (Montag 19,2 / 19,2 / 61,6 %). Markt leicht bewegt (Leipzig 60,5 auf 62,4 %), Favorit bleibt, zwei Tore Abstand (Lehre 7). Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 16,1 / 17,9 / 65,9 % (25.12.: 18,8 / 18,8 / 62,4 %), Modell 16,3 / 17,4 / 66,3 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -109,7 +109,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 12,0 / 16,0 / 72,1 % (Montag 12,7 / 15,8 / 71,5 %), Modell 12,3 / 14,8 / 72,9 % (Montag 12,1 / 14,5 / 73,4 %). Markt leicht bewegt (Bayern 71,5 auf 72,1 %), Kane weiter ohne belegte Rückkehr vor Mitte Februar. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 12,7 / 15,8 / 71,5 % (25.12.: 12,0 / 16,0 / 72,1 %), Modell 12,5 / 14,8 / 72,7 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7, 8) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -125,7 +125,7 @@
    "sieger": "Werder Bremen",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 60,2 / 20,5 / 19,3 % (Montag 60,2 / 20,5 / 19,3 %), Modell 60,6 / 21,0 / 18,4 % (Montag 60,6 / 21,0 / 18,4 %). Quoten unverändert, keine neue Ausfall-Meldung geprüft. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 60,8 / 20,9 / 18,3 % (25.12.: 60,2 / 20,5 / 19,3 %), Modell 61,0 / 20,9 / 18,1 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -141,7 +141,7 @@
    "sieger": "Bayer Leverkusen",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Markt 16,0 / 18,5 / 65,5 % (Montag 16,2 / 18,8 / 65,0 %), Modell 15,7 / 17,9 / 66,4 % (Montag 16,3 / 18,3 / 65,4 %). Markt leicht bewegt (Leverkusen 65,0 auf 65,5 %), Favorit bleibt. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 16,0 / 18,1 / 65,8 % (25.12.: 16,0 / 18,5 / 65,5 %), Modell 15,3 / 17,5 / 67,2 %; keine neue Ausfall-Liste für dieses Spiel geprüft. Die Regeln (Lehre 2, 3, 7) führen zum selben Tipp. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -157,7 +157,7 @@
    "sieger": "Aston Villa",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Quoten unverändert (Abruf-Kopie vom 24.12., 18:23 Uhr UTC), Modellwerte unverändert; keine neue Begründung für eine Änderung. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 47,7 / 25,1 / 27,2 % (unverändert), Modell 47,2 / 25,2 / 27,6 % unverändert; keine neue Begründung für eine Änderung. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -173,7 +173,7 @@
    "sieger": "VfB Stuttgart",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Quoten unverändert (Abruf-Kopie vom 24.12., 18:23 Uhr UTC), Modellwerte unverändert; keine neue Begründung für eine Änderung. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 49,8 / 22,4 / 27,8 % (vorher 50,6 / 23,5 / 26,0 %), Modell 48,9 / 23,0 / 28,1 % unverändert; keine neue Begründung für eine Änderung. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -189,7 +189,7 @@
    "sieger": "FC Bayern München",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Quoten unverändert (Abruf-Kopie vom 24.12., 18:23 Uhr UTC); keine neue Begründung für eine Änderung. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 29,7 / 22,7 / 47,6 % (vorher 29,6 / 23,1 / 47,3 %); keine neue Begründung für eine Änderung. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
@@ -205,7 +205,7 @@
    "sieger": "RB Leipzig",
    "tore": "über 2,5",
    "geaendert": false,
-   "grund": "Am 25.12. geprüft: Quoten unverändert (Abruf-Kopie vom 24.12., 18:23 Uhr UTC); keine neue Begründung für eine Änderung. Tipp bleibt.",
+   "grund": "Am 01.01. geprüft: Markt 63,7 / 19,5 / 16,8 % (unverändert); keine neue Begründung für eine Änderung. Tipp bleibt.",
    "urspruenglich": null,
    "endergebnis": null,
    "bewertung": null
